@@ -2,7 +2,7 @@
 
 A Chrome extension that shows your **Claude.ai Max/Pro usage limits** in real-time directly in your browser toolbar — no more switching tabs to check `/settings/usage`.
 
-![Extension popup showing session and weekly usage bars](.github/screenshot.png)
+![Extension popup showing session and weekly usage bars](screenshot.png)
 
 ## Features
 
