@@ -1,6 +1,6 @@
 # Claude Usage Tracker
 
-A Chrome extension that shows your **Claude.ai Max/Pro usage limits** in real-time directly in your browser toolbar — no more switching tabs to check `/settings/usage`.
+A Chrome extension that shows your **Claude.ai account usage** in real-time directly in your browser toolbar — no more switching tabs to check `/settings/usage`.
 
 ![Extension popup showing session and weekly usage bars](screenshot.png)
 
@@ -11,7 +11,6 @@ A Chrome extension that shows your **Claude.ai Max/Pro usage limits** in real-ti
 - **Weekly usage** — All models, Sonnet, Claude Design
 - **Auto-refresh** every 2 minutes in the background
 - **Manual refresh** button in the popup
-- Works with **Claude Max 5x, Max 20x, Pro** plans
 
 ## Installation
 
